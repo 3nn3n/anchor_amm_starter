@@ -1,3 +1,5 @@
+// Signature: 34L5LdBuQk8MrjHmz8kMWgy4PPRPJCKRD4qn6WHcwegyyEPbWi7XEbTShjPSFd8WnQ9YaFd5LuaD3MbZGx3JCzpN
+
 use anchor_lang::prelude::*;
 
 mod errors;
@@ -5,7 +7,7 @@ mod instructions;
 mod state;
 
 use instructions::*;
-declare_id!("9FVkz5L9LZix4zXYmqJLzKBwRpm9aJ539J26UsZSrLWN");
+declare_id!("C6gNZ4ZEEDXxm3GKuyzS8hr1fhiZfvEJC3nMfVXeTWSP");
 
 #[program]
 pub mod anchor_amm_q4_25 {
